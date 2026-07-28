@@ -60,7 +60,7 @@ Minimal on purpose. No database, no message queue, no external dependencies besi
 The fastest path. Assumes you have Docker + Docker Compose.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/aquila-guardian.git
+git clone https://github.com/ronaldeira/aquila-guardian.git
 cd aquila-guardian
 cp .env.example .env
 # Edit .env and fill in ADMIN_PASSWORD, WEBHOOK_SECRET, TELEGRAM_BOT_TOKEN,
@@ -89,7 +89,7 @@ docker compose down
 If you don't want Docker:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/aquila-guardian.git
+git clone https://github.com/ronaldeira/aquila-guardian.git
 cd aquila-guardian
 npm install
 cp .env.example .env
