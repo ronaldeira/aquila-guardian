@@ -1,0 +1,50 @@
+- generic [ref=e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=e3]:
+    - text: A vaga bate com você —
+    - emphasis [ref=e4]: de verdade?
+  - generic [ref=e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=e6]: Cole o texto da vaga e responda o que quiser. Nosso motor calcula o teto honesto do seu encaixe — o limite que nenhuma IA pode inflar — e verifica sinais de golpe de recrutamento. Este teste roda na hora e não guarda nenhum dado seu.
+  - generic [ref=e7]:
+    - generic [ref=e8]: Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)
+    - textbox "Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)" [ref=e9]:
+      - /placeholder: Cole aqui o anúncio da vaga, do título aos requisitos...
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Anos de experiência (na área)
+        - spinbutton "Anos de experiência (na área)" [ref=e13]
+      - generic [ref=e14]:
+        - generic [ref=e15]: Seu inglês
+        - combobox "Seu inglês" [ref=e16]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=e17]:
+        - generic [ref=e18]: Seu espanhol
+        - combobox "Seu espanhol" [ref=e19]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=e20]:
+        - generic [ref=e21]: Onde você mora
+        - textbox "Onde você mora" [ref=e22]:
+          - /placeholder: "ex.: São Paulo, BR"
+      - generic [ref=e23]:
+        - generic [ref=e24]: Já geriu pessoas?
+        - combobox "Já geriu pessoas?" [ref=e25]:
+          - option "não informar" [selected]
+          - option "sim"
+          - option "não / não quero"
+      - generic [ref=e26]:
+        - checkbox "Só aceito remoto" [ref=e27]
+        - generic [ref=e28]: Só aceito remoto
+    - paragraph [ref=e29]: "Tudo opcional. O que você não informar fica como \"não verificado\" — nunca conta contra você. Mentir só engana você mesmo: aqui a honestidade é o motor."
+    - button "Medir encaixe agora" [ref=e30] [cursor=pointer]
+    - paragraph [ref=e31]: Análise determinística e instantânea. O parecer completo (com leitura da vaga por IA) faz parte dos planos pagos.
+  - contentinfo [ref=e32]: "Este teste usa apenas regras determinísticas — nenhuma IA generativa e nenhum armazenamento. Códigos de sinal de golpe cobertos: upfront_payment, interview_software_install, sensitive_data_request, freemail_contact, artificial_urgency, salary_too_good."

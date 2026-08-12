@@ -1,0 +1,448 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e172]:
+      - img "Final Round AI" [ref=e174] [cursor=pointer]
+      - generic [ref=e175]:
+        - link [ref=e177] [cursor=pointer]:
+          - /url: /dashboard
+        - generic [ref=e182]:
+          - link [ref=e183] [cursor=pointer]:
+            - /url: /interview-copilot
+          - link [ref=e188] [cursor=pointer]:
+            - /url: /ai-mock-interview
+          - link [ref=e192] [cursor=pointer]:
+            - /url: /ai-job-hunter
+        - link [ref=e198] [cursor=pointer]:
+          - /url: /getting-started
+    - generic [ref=e6]:
+      - generic [ref=e10]:
+        - link "Subscription" [ref=e11] [cursor=pointer]:
+          - /url: /subscription
+        - button "Sign up" [ref=e202]: Sign up - It's Free!
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - heading "Subscription" [level=1] [ref=e16]
+          - main [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]:
+                - generic [ref=e206]: WORKS FOR ALL INTERVIEW TYPES
+                - generic [ref=e208]:
+                  - generic [ref=e209]: WORKS WITH
+                  - generic [ref=e210]:
+                    - generic [ref=e211]:
+                      - img "ChatGPT" [ref=e212]
+                      - generic [ref=e213]: CHATGPT 5.1
+                    - generic [ref=e214]:
+                      - img "Claude" [ref=e215]
+                      - generic [ref=e216]: CLAUDE
+                    - generic [ref=e217]:
+                      - img "Gemini" [ref=e218]
+                      - generic [ref=e219]: GEMINI 3.0
+              - heading "Ace Your Next Interview" [level=1] [ref=e221]
+              - paragraph [ref=e222]: Get the right plan and the right tools to prepare with confidence at any stage of your career, all in one place.
+              - generic [ref=e223]:
+                - paragraph [ref=e224]: Trusted By High-Performing Candidates Globally
+                - generic [ref=e225]:
+                  - img "Amazon" [ref=e226]
+                  - img "Google" [ref=e227]
+                  - img "Apple" [ref=e228]
+                  - img "Nvidia" [ref=e229]
+            - generic [ref=e230]:
+              - generic [ref=e232]:
+                - generic [ref=e233] [cursor=pointer]:
+                  - generic [ref=e234]: Free Plan
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: $0.00
+                    - generic [ref=e239]: / Month
+                  - button "current" [disabled] [ref=e243]
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - generic [ref=e247]: ✓
+                      - generic [ref=e248]: Unlimited mock interviews
+                    - generic [ref=e249]:
+                      - generic [ref=e250]: ✓
+                      - generic [ref=e251]: Basic AI interview report
+                    - generic [ref=e252]:
+                      - generic [ref=e253]: ✓
+                      - generic [ref=e254]: Limited question bank access
+                - generic [ref=e255] [cursor=pointer]:
+                  - generic [ref=e256]: Monthly Plan
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: $150.00
+                    - generic [ref=e261]: / Month
+                  - button "Subscribe" [ref=e265]
+                  - generic [ref=e267]:
+                    - paragraph [ref=e268]: "Everything in Free, plus:"
+                    - generic [ref=e269]:
+                      - generic [ref=e270]: +
+                      - generic [ref=e271]: Unlimited Interview Copilot
+                    - generic [ref=e272]:
+                      - generic [ref=e273]: +
+                      - generic [ref=e274]: Stealth mode
+                    - generic [ref=e275]:
+                      - generic [ref=e276]: +
+                      - generic [ref=e277]: Advanced AI interview report
+                    - generic [ref=e278]:
+                      - generic [ref=e279]: +
+                      - generic [ref=e280]: All interview types (Coding, HireVue, Phone & more)
+                    - generic [ref=e281]:
+                      - generic [ref=e282]: +
+                      - generic [ref=e283]: Full question bank (10,000+ questions)
+                    - generic [ref=e284]:
+                      - generic [ref=e285]: +
+                      - generic [ref=e286]: Standard AI models
+                - generic [ref=e287] [cursor=pointer]:
+                  - generic [ref=e288]: Quarterly Plan
+                  - generic [ref=e290]:
+                    - generic [ref=e291]:
+                      - generic [ref=e292]: $83.33
+                      - generic [ref=e293]: / Month
+                    - generic [ref=e294]: (BILLED QUARTERLY)
+                  - button "Subscribe" [ref=e298]
+                  - generic [ref=e300]:
+                    - paragraph [ref=e301]: "Everything in Free, plus:"
+                    - generic [ref=e302]:
+                      - generic [ref=e303]: +
+                      - generic [ref=e304]: Unlimited Interview Copilot
+                    - generic [ref=e305]:
+                      - generic [ref=e306]: +
+                      - generic [ref=e307]: Stealth mode
+                    - generic [ref=e308]:
+                      - generic [ref=e309]: +
+                      - generic [ref=e310]: Advanced AI interview report
+                    - generic [ref=e311]:
+                      - generic [ref=e312]: +
+                      - generic [ref=e313]: All interview types (Coding, HireVue, Phone & more)
+                    - generic [ref=e314]:
+                      - generic [ref=e315]: +
+                      - generic [ref=e316]: Full question bank (10,000+ questions)
+                    - generic [ref=e317]:
+                      - generic [ref=e318]: +
+                      - generic [ref=e319]: Standard AI models
+                - generic [ref=e320] [cursor=pointer]:
+                  - generic [ref=e321]: Yearly Plan
+                  - generic [ref=e323]:
+                    - generic [ref=e324]:
+                      - generic [ref=e325]: $25.00
+                      - generic [ref=e326]: / Month
+                    - generic [ref=e327]: (BILLED ANNUALLY)
+                  - button "Subscribe" [ref=e331]
+                  - generic [ref=e333]:
+                    - paragraph [ref=e334]: "Everything in Free, plus:"
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: +
+                      - generic [ref=e337]: Unlimited Interview Copilot
+                    - generic [ref=e338]:
+                      - generic [ref=e339]: +
+                      - generic [ref=e340]: Stealth mode
+                    - generic [ref=e341]:
+                      - generic [ref=e342]: +
+                      - generic [ref=e343]: Advanced AI interview report
+                    - generic [ref=e344]:
+                      - generic [ref=e345]: +
+                      - generic [ref=e346]: All interview types (Coding, HireVue, Phone & more)
+                    - generic [ref=e347]:
+                      - generic [ref=e348]: +
+                      - generic [ref=e349]: Full question bank (10,000+ questions)
+                    - generic [ref=e350]:
+                      - generic [ref=e351]: +
+                      - generic [ref=e352]: Standard AI models — fast & reliable
+                    - generic [ref=e353]:
+                      - generic [ref=e354]: +
+                      - generic [ref=e355]: Priority support
+                - generic [ref=e356] [cursor=pointer]:
+                  - generic [ref=e357]: Final Round AI Premium MAX Plan
+                  - generic [ref=e359]:
+                    - generic [ref=e360]:
+                      - generic [ref=e361]: $41.67
+                      - generic [ref=e362]: / Month
+                    - generic [ref=e363]: (BILLED ANNUALLY)
+                  - button "Subscribe" [ref=e367]
+                  - generic [ref=e369]:
+                    - paragraph [ref=e370]: "Everything in Free, plus:"
+                    - generic [ref=e371]:
+                      - generic [ref=e372]: +
+                      - generic [ref=e373]: Unlimited Interview Copilot
+                    - generic [ref=e374]:
+                      - generic [ref=e375]: +
+                      - generic [ref=e376]: Stealth mode
+                    - generic [ref=e377]:
+                      - generic [ref=e378]: +
+                      - generic [ref=e379]: Advanced AI interview report
+                    - generic [ref=e380]:
+                      - generic [ref=e381]: +
+                      - generic [ref=e382]: All interview types (Coding, HireVue, Phone & more)
+                    - generic [ref=e383]:
+                      - generic [ref=e384]: +
+                      - generic [ref=e385]: Full question bank (10,000+ questions)
+                    - generic [ref=e386]:
+                      - generic [ref=e387]: +
+                      - generic [ref=e388]: Premium AI models — top-tier speed & accuracy
+                    - generic [ref=e389]:
+                      - generic [ref=e390]: +
+                      - generic [ref=e391]: Early access to new AI features
+                    - generic [ref=e392]:
+                      - generic [ref=e393]: +
+                      - generic [ref=e394]: Priority+ support (under 1 hr response)
+              - generic [ref=e395]:
+                - heading "Upgrade to access coding interview" [level=2] [ref=e396]
+                - generic [ref=e397]:
+                  - generic [ref=e398]: 3x accuracy 🎯
+                  - generic [ref=e399]: 2x faster ⚡⚡
+                  - generic [ref=e400]:
+                    - generic [ref=e401]: with
+                    - generic [ref=e402]: Stealth Mode 👀
+                    - generic [ref=e403]: enabled
+                - button "See all features and compare plans" [ref=e404]
+            - generic [ref=e407]:
+              - generic [ref=e408]:
+                - heading "Millions Got A Job Quicker" [level=2] [ref=e410]
+                - paragraph [ref=e411]: From first application to final offer, Final Round AI empowers job seekers to succeed with confidence. Start with a free forever plan and upgrade as you need.
+                - button "Free Forever" [ref=e413]
+              - generic [ref=e414]:
+                - generic [ref=e415]:
+                  - button [ref=e419]:
+                    - img "Inourie testimonial" [ref=e420]
+                    - generic [ref=e425]:
+                      - paragraph [ref=e426]: "@inourie"
+                      - paragraph [ref=e427]: Inourie
+                      - paragraph [ref=e428]: Perfecting my answers with AI guidance made all the difference!
+                  - button [ref=e432]:
+                    - img "Emily testimonial" [ref=e433]
+                    - generic [ref=e438]:
+                      - paragraph [ref=e439]: "@emily"
+                      - paragraph [ref=e440]: Emily
+                      - paragraph [ref=e441]: AI totally transformed my interview prep and confidence!
+                  - button [ref=e445]:
+                    - img "Joe testimonial" [ref=e446]
+                    - generic [ref=e451]:
+                      - paragraph [ref=e452]: "@joe"
+                      - paragraph [ref=e453]: Joe
+                      - paragraph [ref=e454]: AI gives me confidence in interviews.
+                - generic [ref=e455]:
+                  - button [ref=e456]
+                  - button [ref=e459]
+            - generic [ref=e462]:
+              - heading "FAQ" [level=2] [ref=e464]
+              - paragraph [ref=e465]:
+                - text: Every question you might possibly think of, alternatively you can always reach out to us at
+                - link "hi@finalroundai.com" [ref=e466] [cursor=pointer]:
+                  - /url: mailto:hi@finalroundai.com
+              - generic [ref=e467]:
+                - generic [ref=e468]:
+                  - button "What is Final Round AI's 3-day money-back guarantee, and how does it work?" [ref=e469]
+                  - paragraph [ref=e474]: "We offer a 72-hour money-back guarantee on first-time purchases of Quarterly and Yearly Plans. To request a refund, email hi@finalroundai.com within 3 days of purchase. Your account usage must be reasonable and limited, excessive use may disqualify you from a refund. Note: Monthly plans are non-refundable. Renewals and plan upgrades are also non-refundable. We reserve the right to decline refunds in cases of misuse or Terms of Service violations."
+                - generic [ref=e475]:
+                  - button "How secure is Final Round AI?" [ref=e476]
+                  - paragraph [ref=e480]: Your privacy and security are extremely important to us. While we cannot control or override certain browser-level settings or restrictions imposed by third-party meeting platforms, you can always use our Native App to ensure the highest level of protection. The Native App enables Full Stealth Mode, which is fully undetectable across all major interview platforms and provides the most secure experience possible. Our goal is to make sure you always feel safe, confident, and protected when using Final Round AI in any interview environment.
+                - generic [ref=e481]:
+                  - button "Can I use Final Round AI on multiple devices?" [ref=e482]
+                  - paragraph [ref=e486]: Yes — you can use Final Round AI on multiple devices without any limitations. Your subscription works seamlessly across desktop, laptop, mobile browsers, and our Native App. Whether you're switching between devices or preparing interviews on the go, you can always sign in and continue using the product wherever it's most convenient for you.
+                - generic [ref=e487]:
+                  - button "What type of payment does Final Round AI accept for the subscription?" [ref=e488]
+                  - paragraph [ref=e492]: Final Round AI accepts all major global payment methods, including Visa, Mastercard, American Express, Discover, UPI/Net Banking for India users, and Apple Pay or Google Pay in supported regions. All payments are processed securely through our encrypted billing provider to ensure a safe and seamless checkout experience.
+                - generic [ref=e493]:
+                  - button "Do you offer any discount?" [ref=e494]
+                  - paragraph [ref=e498]:
+                    - text: Yes — we offer discounted pricing through our Yearly & Quarterly plan, which provides the greatest overall savings compared to Weekly or Monthly billing. We also run limited-time promotions for job seekers, students, and returning users. You can always view our current discount offers at
+                    - link "finalroundai.com/discount" [ref=e499] [cursor=pointer]:
+                      - /url: https://www.finalroundai.com/special-discount
+        - contentinfo [ref=e17]:
+          - generic [ref=e18]:
+            - link [ref=e19] [cursor=pointer]:
+              - /url: /
+              - img "Final Round AI Logo" [ref=e20]
+            - generic [ref=e21]:
+              - link [ref=e22] [cursor=pointer]:
+                - /url: https://www.facebook.com/finalroundai/
+                - img "Facebook" [ref=e23]
+              - link [ref=e24] [cursor=pointer]:
+                - /url: https://x.com/finalround_ai
+                - img "X" [ref=e25]
+              - link [ref=e26] [cursor=pointer]:
+                - /url: https://www.instagram.com/finalround_ai/
+                - img "Instagram" [ref=e27]
+              - link [ref=e28] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@finalroundai.com
+                - img "TikTok" [ref=e29]
+              - link [ref=e30] [cursor=pointer]:
+                - /url: https://www.youtube.com/@FinalRoundAI
+                - img "YouTube" [ref=e31]
+              - link [ref=e32] [cursor=pointer]:
+                - /url: https://www.producthunt.com/products/final-round-ai
+                - img "Product Hunt" [ref=e33]
+          - separator [ref=e34]
+          - navigation [ref=e35]:
+            - list [ref=e36]:
+              - listitem [ref=e37]: Company
+              - listitem [ref=e38]:
+                - link "About" [ref=e39] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e40]:
+                - link "Contact Us" [ref=e41] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e42]:
+                - link "Referral Program" [ref=e43] [cursor=pointer]:
+                  - /url: /referral-program
+              - generic:
+                - listitem [ref=e44]:
+                  - link "Special Discount" [ref=e45] [cursor=pointer]:
+                    - /url: /special-discount
+                - listitem [ref=e46]:
+                  - link "Careers" [ref=e47] [cursor=pointer]:
+                    - /url: /careers
+                - listitem [ref=e48]:
+                  - link "FAQ" [ref=e49] [cursor=pointer]:
+                    - /url: /frequently-asked-questions
+                - listitem [ref=e50]:
+                  - link "Media Kit" [ref=e51] [cursor=pointer]:
+                    - /url: /media-kit
+                - listitem [ref=e52]:
+                  - link "How Final Round AI Works" [ref=e53] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=nBoH3bjPLWQ
+                - listitem [ref=e54]:
+                  - link "Changelog" [ref=e55] [cursor=pointer]:
+                    - /url: /updates
+              - listitem [ref=e56]:
+                - button "More" [ref=e57]
+            - list [ref=e61]:
+              - listitem [ref=e62]: Products
+              - listitem [ref=e63]:
+                - link "Interview Copilot" [ref=e64] [cursor=pointer]:
+                  - /url: /interview-copilot
+              - listitem [ref=e65]:
+                - link "AI Mock Interview" [ref=e66] [cursor=pointer]:
+                  - /url: /ai-mock-interview
+              - listitem [ref=e67]:
+                - link "Download Our App" [ref=e68] [cursor=pointer]:
+                  - /url: /download
+              - generic:
+                - listitem [ref=e69]:
+                  - link "General Interview" [ref=e70] [cursor=pointer]:
+                    - /url: /general-interview
+                - listitem [ref=e71]:
+                  - link "Coding Interview" [ref=e72] [cursor=pointer]:
+                    - /url: /coding-interview
+                - listitem [ref=e73]:
+                  - link "System Design Interview" [ref=e74] [cursor=pointer]:
+                    - /url: /system-design-interview
+                - listitem [ref=e75]:
+                  - link "Hirevue Interviews" [ref=e76] [cursor=pointer]:
+                    - /url: /hirevue-interview-assistant
+                - listitem [ref=e77]:
+                  - link "Phone Interviews" [ref=e78] [cursor=pointer]:
+                    - /url: /phone-interview
+                - listitem [ref=e79]:
+                  - link "AI Salary Calculator" [ref=e80] [cursor=pointer]:
+                    - /url: /ai-salary-calculator
+              - listitem [ref=e81]:
+                - button "More" [ref=e82]
+            - list [ref=e86]:
+              - listitem [ref=e87]: Use Cases
+              - listitem [ref=e88]:
+                - link "For Software Engineers" [ref=e89] [cursor=pointer]:
+                  - /url: /use-cases/software-engineers
+              - listitem [ref=e90]:
+                - link "For Product Managers" [ref=e91] [cursor=pointer]:
+                  - /url: /use-cases/product-managers
+              - listitem [ref=e92]:
+                - link "For Consultants" [ref=e93] [cursor=pointer]:
+                  - /url: /use-cases/for-consultants
+              - generic:
+                - listitem [ref=e94]:
+                  - link "For Data Scientists" [ref=e95] [cursor=pointer]:
+                    - /url: /use-cases/data-scientists
+                - listitem [ref=e96]:
+                  - link "For Finance Professionals" [ref=e97] [cursor=pointer]:
+                    - /url: /use-cases/finance-professionals
+                - listitem [ref=e98]:
+                  - link "For Remote Jobs" [ref=e99] [cursor=pointer]:
+                    - /url: /use-cases/remote-jobs
+              - listitem [ref=e100]:
+                - button "More" [ref=e101]
+            - list [ref=e105]:
+              - listitem [ref=e106]: AI Tools
+              - listitem [ref=e107]:
+                - link "Coding Interview Copilot" [ref=e108] [cursor=pointer]:
+                  - /url: /coding-copilot
+              - listitem [ref=e109]:
+                - link "AI Career Coach" [ref=e110] [cursor=pointer]:
+                  - /url: /career-coach
+              - listitem [ref=e111]:
+                - link "Resume Checker" [ref=e112] [cursor=pointer]:
+                  - /url: /resume-checker
+              - generic:
+                - listitem [ref=e113]:
+                  - link "Recruiters Hotline" [ref=e114] [cursor=pointer]:
+                    - /url: /recruiters-hotline
+                - listitem [ref=e115]:
+                  - link "Cover Letter Generator" [ref=e116] [cursor=pointer]:
+                    - /url: /cover-letter-generator
+                - listitem [ref=e117]:
+                  - link "LinkedIn Profile Optimizer" [ref=e118] [cursor=pointer]:
+                    - /url: /linkedin-profile-optimizer
+                - listitem [ref=e119]:
+                  - link "LinkedIn Resume Builder" [ref=e120] [cursor=pointer]:
+                    - /url: /linkedin-resume-builder
+                - listitem [ref=e121]:
+                  - link "LeetCode Interview Assistant" [ref=e122] [cursor=pointer]:
+                    - /url: /leetcode-interview-assistant
+                - listitem [ref=e123]:
+                  - link "Salary to Hourly Calculator" [ref=e124] [cursor=pointer]:
+                    - /url: /salary-to-hourly-calculator
+                - listitem [ref=e125]:
+                  - link "College Admission Interviews" [ref=e126] [cursor=pointer]:
+                    - /url: /college-admission
+                - listitem [ref=e127]:
+                  - link "Speech Analysis" [ref=e128] [cursor=pointer]:
+                    - /url: /speech-analysis
+              - listitem [ref=e129]:
+                - button "More" [ref=e130]
+            - list [ref=e134]:
+              - listitem [ref=e135]: Resources
+              - listitem [ref=e136]:
+                - link "Blogs" [ref=e137] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e138]:
+                - link "Community" [ref=e139] [cursor=pointer]:
+                  - /url: https://www.finalroundai.com/community
+              - listitem [ref=e140]:
+                - link "Tech Layoffs" [ref=e141] [cursor=pointer]:
+                  - /url: /tech-layoffs
+              - generic:
+                - listitem [ref=e142]:
+                  - link "Glossary" [ref=e143] [cursor=pointer]:
+                    - /url: /glossary
+                - listitem [ref=e144]:
+                  - link "Interview Question Bank" [ref=e145] [cursor=pointer]:
+                    - /url: /interview-questions
+                - listitem [ref=e146]:
+                  - link "FAQ" [ref=e147] [cursor=pointer]:
+                    - /url: /frequently-asked-questions
+                - listitem [ref=e148]:
+                  - link "Testimonials" [ref=e149] [cursor=pointer]:
+                    - /url: /#testimonials
+                - listitem [ref=e150]:
+                  - link "Comparison" [ref=e151] [cursor=pointer]:
+                    - /url: /compare
+              - listitem [ref=e152]:
+                - button "More" [ref=e153]
+          - separator [ref=e157]
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - iframe [ref=e161]:
+                - link "All services are online" [ref=f1e2] [cursor=pointer]:
+                  - /url: https://status.finalroundai.com
+              - generic [ref=e162]:
+                - link "Refund Policy" [ref=e164] [cursor=pointer]:
+                  - /url: /refund-policy
+                - link "Privacy Policy" [ref=e166] [cursor=pointer]:
+                  - /url: /privacy-policy
+                - link "Terms & Conditions" [ref=e168] [cursor=pointer]:
+                  - /url: /terms-of-use
+                - link "Security" [ref=e170] [cursor=pointer]:
+                  - /url: /security
+            - generic [ref=e171]: "Disclaimer: This platform provides guidance, resources, and support to enhance your job search. However, securing employment within 30 days depends on various factors beyond our control, including market conditions, individual effort, and employer decisions. We do not guarantee job placement within any specific timeframe. © 2026 Final Round AI, 188 King St, Unit 402 San Francisco, CA, 94107"
+  - region "Notifications alt+T"
+  - alert [ref=e500]
+  - button "Open chat window" [ref=e501] [cursor=pointer]

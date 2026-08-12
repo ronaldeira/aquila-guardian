@@ -1,0 +1,96 @@
+- generic [ref=e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=e3]:
+    - text: A vaga bate com você —
+    - emphasis [ref=e4]: de verdade?
+  - generic [ref=e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=e6]: Cole o texto da vaga e responda o que quiser. Nosso motor calcula o teto honesto do seu encaixe — o limite que nenhuma IA pode inflar — e verifica sinais de golpe de recrutamento. Este teste roda na hora e não guarda nenhum dado seu.
+  - generic [ref=e7]:
+    - generic [ref=e8]: Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)
+    - textbox "Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)" [ref=e9]:
+      - /placeholder: Cole aqui o anúncio da vaga, do título aos requisitos...
+      - text: Pessoa Engenheira de Software Sênior A Zenith Fintech está contratando para o escritório em São Paulo, modelo híbrido. Buscamos profissional com mínimo de 5 anos de experiência em backend. Inglês fluente é obrigatório para o dia a dia com times globais. Você vai liderar time de engenharia, com gestão de equipe e de pessoas.
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Anos de experiência (na área)
+        - spinbutton "Anos de experiência (na área)" [ref=e13]: "3"
+      - generic [ref=e14]:
+        - generic [ref=e15]: Seu inglês
+        - combobox "Seu inglês" [ref=e16]:
+          - option "não informar"
+          - option "básico"
+          - option "intermediário" [selected]
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=e17]:
+        - generic [ref=e18]: Seu espanhol
+        - combobox "Seu espanhol" [ref=e19]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=e20]:
+        - generic [ref=e21]: Onde você mora
+        - textbox "Onde você mora" [ref=e22]:
+          - /placeholder: "ex.: São Paulo, BR"
+          - text: São Paulo
+      - generic [ref=e23]:
+        - generic [ref=e24]: Já geriu pessoas?
+        - combobox "Já geriu pessoas?" [ref=e25]:
+          - option "não informar"
+          - option "sim"
+          - option "não / não quero" [selected]
+      - generic [ref=e26]:
+        - checkbox "Só aceito remoto" [ref=e27]
+        - generic [ref=e28]: Só aceito remoto
+    - paragraph [ref=e29]: "Tudo opcional. O que você não informar fica como \"não verificado\" — nunca conta contra você. Mentir só engana você mesmo: aqui a honestidade é o motor."
+    - button "Medir encaixe agora" [ref=e30] [cursor=pointer]
+    - paragraph [ref=e31]: Análise determinística e instantânea. O parecer completo (com leitura da vaga por IA) faz parte dos planos pagos.
+  - generic [ref=e33]:
+    - paragraph [ref=e34]: Seu teto honesto nesta vaga
+    - paragraph [ref=e35]: Pessoa Engenheira de Software Sênior · Sênior
+    - generic [ref=e41]:
+      - generic [ref=e42]: "0"
+      - generic [ref=e43]: teto 20
+      - generic [ref=e44]: "100"
+    - paragraph [ref=e45]: "Encaixe fraco: as travas abaixo limitam seu teto a 20. Talvez seu tempo renda mais em outra vaga — ou fechando esses gaps. É uma vaga de esticada (stretch) — possível, com narrativa certa."
+    - generic [ref=e46]:
+      - heading "Verificações objetivas" [level=3] [ref=e47]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]: não bate
+          - generic [ref=e51]:
+            - text: Experiência
+            - paragraph [ref=e52]: A vaga pede 5+ anos; o que você informou fica abaixo.
+        - generic [ref=e53]:
+          - generic [ref=e54]: não bate
+          - generic [ref=e55]:
+            - text: "Idioma: Inglês"
+            - paragraph [ref=e56]: A vaga exige fluência; o nível que você informou é menor.
+        - generic [ref=e57]:
+          - generic [ref=e58]: não bate
+          - generic [ref=e59]:
+            - text: Gestão de pessoas
+            - paragraph [ref=e60]: A vaga exige gestão de pessoas e você indicou que não é o seu caso.
+        - generic [ref=e61]:
+          - generic [ref=e62]: confirma
+          - generic [ref=e63]:
+            - text: Localização / modelo
+            - paragraph [ref=e64]: Compatível com Híbrido em São Paulo.
+    - generic [ref=e65]:
+      - heading "Leitura da vaga" [level=3] [ref=e66]
+      - generic [ref=e67]:
+        - generic [ref=e68]: Origem não identificada
+        - generic [ref=e69]: Híbrido
+        - generic [ref=e70]: 5+ anos
+        - generic [ref=e71]: exige Inglês
+        - generic [ref=e72]: exige gestão
+    - generic [ref=e73]:
+      - text: Quer o parecer completo?
+      - paragraph [ref=e74]: Análise da vaga por IA dentro deste teto, seus gaps com plano de ação e o que dizer na candidatura — sempre com a sua verdade.
+      - link "Conhecer os planos" [ref=e75] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=e32]: "Este teste usa apenas regras determinísticas — nenhuma IA generativa e nenhum armazenamento. Códigos de sinal de golpe cobertos: upfront_payment, interview_software_install, sensitive_data_request, freemail_contact, artificial_urgency, salary_too_good."

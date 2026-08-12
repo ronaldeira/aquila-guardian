@@ -1,0 +1,61 @@
+- generic [ref=f16e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=f16e3]:
+    - text: A vaga bate com você —
+    - emphasis [ref=f16e4]: de verdade?
+  - generic [ref=f16e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=f16e6]: Cole o texto da vaga e conte um pouco de você. Comparamos os requisitos da vaga com as suas respostas, calculamos o teto honesto do seu encaixe — o limite que nenhuma IA pode inflar — e verificamos sinais de golpe de recrutamento. Este teste roda na hora e não guarda nenhum dado seu.
+  - generic [ref=f16e7]:
+    - generic [ref=f16e8]: Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)
+    - textbox "Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)" [ref=f16e9]:
+      - /placeholder: Cole aqui o anúncio da vaga, do título aos requisitos...
+    - generic [ref=f16e10]:
+      - text: Seu currículo
+      - generic [ref=f16e11]: — obrigatório; sem o seu lado não dá pra medir encaixe de forma justa. Lemos o texto e comparamos com a vaga na hora.
+    - textbox "Seu currículo — obrigatório; sem o seu lado não dá pra medir encaixe de forma justa. Lemos o texto e comparamos com a vaga na hora." [ref=f16e12]:
+      - /placeholder: Cole aqui o texto do seu CV...
+    - paragraph [ref=f16e13]:
+      - text: Não tem currículo ainda?
+      - link "Monte o seu grátis em minutos" [ref=f16e14] [cursor=pointer]:
+        - /url: /primeiro-cv
+      - text: e volte aqui.
+    - paragraph [ref=f16e15]: "Confira ou complete o seu lado — o que estiver em branco a gente tenta preencher do seu CV:"
+    - generic [ref=f16e16]:
+      - generic [ref=f16e17]:
+        - generic [ref=f16e18]: Anos de experiência (na área)
+        - spinbutton "Anos de experiência (na área)" [ref=f16e19]
+      - generic [ref=f16e20]:
+        - generic [ref=f16e21]: Seu inglês
+        - combobox "Seu inglês" [ref=f16e22]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=f16e23]:
+        - generic [ref=f16e24]: Seu espanhol
+        - combobox "Seu espanhol" [ref=f16e25]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=f16e26]:
+        - generic [ref=f16e27]: Onde você mora
+        - textbox "Onde você mora" [ref=f16e28]:
+          - /placeholder: "ex.: São Paulo, BR"
+      - generic [ref=f16e29]:
+        - generic [ref=f16e30]: Já geriu pessoas?
+        - combobox "Já geriu pessoas?" [ref=f16e31]:
+          - option "não informar" [selected]
+          - option "sim"
+          - option "não / não quero"
+      - generic [ref=f16e32]:
+        - checkbox "Só aceito remoto" [ref=f16e33]
+        - generic [ref=f16e34]: Só aceito remoto
+    - paragraph [ref=f16e35]: "O currículo é obrigatório; estes campos servem só para confirmar ou completar o que lemos do seu CV. O que ficar em branco vira \"não verificado\" — nunca conta contra você. Mentir só engana você mesmo: aqui a honestidade é o motor."
+    - button "Medir encaixe agora" [ref=f16e36] [cursor=pointer]
+    - paragraph [ref=f16e37]: Análise por regras, instantânea e sem guardar nada. Nos planos, um agente de IA lê seu CV a fundo, escreve o parecer e reescreve por vaga.
+  - contentinfo [ref=f16e38]: "Este teste usa apenas regras determinísticas — nenhuma IA generativa e nenhum armazenamento. Códigos de sinal de golpe cobertos: upfront_payment, interview_software_install, sensitive_data_request, freemail_contact, artificial_urgency, salary_too_good."

@@ -1,0 +1,106 @@
+- generic [ref=f23e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=f23e3]:
+    - text: A vaga bate com você —
+    - emphasis [ref=f23e4]: de verdade?
+  - generic [ref=f23e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=f23e6]: Cole o texto da vaga e conte um pouco de você. Comparamos os requisitos da vaga com as suas respostas, calculamos o teto honesto do seu encaixe — o limite que nenhuma IA pode inflar — e verificamos sinais de golpe de recrutamento. Este teste roda na hora e não guarda nenhum dado seu.
+  - generic [ref=f23e7]:
+    - generic [ref=f23e8]: Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)
+    - textbox "Texto da vaga — cole o anúncio inteiro (mínimo ~60 caracteres)" [ref=f23e9]:
+      - /placeholder: Cole aqui o anúncio da vaga, do título aos requisitos...
+      - text: About the job Desenvolvedor(a) Backend Python. Trabalho remoto. Buscamos alguém organizado com vontade de aprender e crescer no time de engenharia.
+    - generic [ref=f23e10]:
+      - text: Seu currículo
+      - generic [ref=f23e11]: — obrigatório; sem o seu lado não dá pra medir encaixe de forma justa. Lemos o texto e comparamos com a vaga na hora.
+    - textbox "Seu currículo — obrigatório; sem o seu lado não dá pra medir encaixe de forma justa. Lemos o texto e comparamos com a vaga na hora." [ref=f23e12]:
+      - /placeholder: Cole aqui o texto do seu CV...
+      - text: João Souza. 4 anos como vendedor e consultor comercial numa loja de eletrônicos. Bati metas de vendas, atendia 50 clientes por dia, negociava preços e fechava contratos. Organizado e comunicativo. Ensino médio completo.
+    - paragraph [ref=f23e13]:
+      - text: Não tem currículo ainda?
+      - link "Monte o seu grátis em minutos" [ref=f23e14] [cursor=pointer]:
+        - /url: /primeiro-cv
+      - text: e volte aqui.
+    - paragraph [ref=f23e15]: "Confira ou complete o seu lado — o que estiver em branco a gente tenta preencher do seu CV:"
+    - generic [ref=f23e16]:
+      - generic [ref=f23e17]:
+        - generic [ref=f23e18]: Anos de experiência (na área)
+        - spinbutton "Anos de experiência (na área)" [ref=f23e19]
+      - generic [ref=f23e20]:
+        - generic [ref=f23e21]: Seu inglês
+        - combobox "Seu inglês" [ref=f23e22]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=f23e23]:
+        - generic [ref=f23e24]: Seu espanhol
+        - combobox "Seu espanhol" [ref=f23e25]:
+          - option "não informar" [selected]
+          - option "básico"
+          - option "intermediário"
+          - option "avançado"
+          - option "fluente"
+          - option "nativo"
+      - generic [ref=f23e26]:
+        - generic [ref=f23e27]: Onde você mora
+        - textbox "Onde você mora" [ref=f23e28]:
+          - /placeholder: "ex.: São Paulo, BR"
+      - generic [ref=f23e29]:
+        - generic [ref=f23e30]: Já geriu pessoas?
+        - combobox "Já geriu pessoas?" [ref=f23e31]:
+          - option "não informar" [selected]
+          - option "sim"
+          - option "não / não quero"
+      - generic [ref=f23e32]:
+        - checkbox "Só aceito remoto" [ref=f23e33]
+        - generic [ref=f23e34]: Só aceito remoto
+    - paragraph [ref=f23e35]: "O currículo é obrigatório; estes campos servem só para confirmar ou completar o que lemos do seu CV. O que ficar em branco vira \"não verificado\" — nunca conta contra você. Mentir só engana você mesmo: aqui a honestidade é o motor."
+    - button "Medir encaixe agora" [ref=f23e36] [cursor=pointer]
+    - paragraph [ref=f23e37]: Análise por regras, instantânea e sem guardar nada. Nos planos, um agente de IA lê seu CV a fundo, escreve o parecer e reescreve por vaga.
+  - generic [ref=f23e39]:
+    - paragraph [ref=f23e40]: Seu teto honesto nesta vaga
+    - paragraph [ref=f23e41]: About the job
+    - generic [ref=f23e42]:
+      - generic [ref=f23e43]: "leitura limitada: só 2 requisitos objetivos"
+      - generic [ref=f23e44]: poucos sinais por regra — a regra não diz se a vaga é da sua área
+    - generic [ref=f23e45]:
+      - generic [ref=f23e50]:
+        - generic [ref=f23e51]: "0"
+        - generic [ref=f23e52]: teto 100
+        - generic [ref=f23e53]: "100"
+      - generic [ref=f23e54]:
+        - generic [ref=f23e55]: conferido
+        - generic [ref=f23e57]: não avaliado
+        - generic [ref=f23e59]: acima do teto
+    - paragraph [ref=f23e61]: "Você bate no 1 requisito objetivo que deu pra checar, mas foram poucos. Atenção: teto 100 NÃO é aprovação. As regras não avaliam se a sua área e o tipo de trabalho combinam com a vaga — quem faz isso é o parecer completo (por IA, nos planos). Leia antes de decidir se vale aplicar."
+    - generic [ref=f23e62]:
+      - heading "Sua maior alavanca" [level=3] [ref=f23e63]
+      - paragraph [ref=f23e64]: A vaga valoriza Python e essa palavra não apareceu no seu CV. Se você tem essa experiência, escreva-a com esse termo — os filtros de triagem procuram a palavra exata.
+    - generic [ref=f23e65]:
+      - heading "Seu CV × a vaga" [level=3] [ref=f23e66]
+      - generic [ref=f23e67]:
+        - generic [ref=f23e68]:
+          - generic [ref=f23e69]: não achei
+          - generic [ref=f23e70]: “Python” — a vaga cita e não encontrei essa palavra no seu CV.
+        - paragraph [ref=f23e71]: "Não achar a palavra não quer dizer que você não tem a competência — mas, se tiver, escreva com o termo exato da vaga: os sistemas de triagem (ATS) procuram a palavra literal."
+    - generic [ref=f23e72]:
+      - heading "Verificações objetivas" [level=3] [ref=f23e73]
+      - generic [ref=f23e75]:
+        - generic [ref=f23e76]: confirma
+        - generic [ref=f23e77]:
+          - text: Localização / modelo
+          - paragraph [ref=f23e78]: Compatível com Remoto.
+    - generic [ref=f23e79]:
+      - heading "Leitura da vaga" [level=3] [ref=f23e80]
+      - generic [ref=f23e81]:
+        - generic [ref=f23e82]: Origem não identificada
+        - generic [ref=f23e83]: Remoto
+    - generic [ref=f23e84]:
+      - text: Quer o parecer completo?
+      - paragraph [ref=f23e85]: Análise da vaga por IA dentro deste teto, seus gaps com plano de ação e o que dizer na candidatura — sempre com a sua verdade.
+      - link "Conhecer os planos" [ref=f23e86] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=f23e38]: "Este teste usa apenas regras determinísticas — nenhuma IA generativa e nenhum armazenamento. Códigos de sinal de golpe cobertos: upfront_payment, interview_software_install, sensitive_data_request, freemail_contact, artificial_urgency, salary_too_good."

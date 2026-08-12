@@ -1,0 +1,8 @@
+- generic [ref=f3e2]:
+  - heading "🧭 Projeto em construção" [level=1] [ref=f3e3]
+  - generic [ref=f3e4]: Acesso restrito
+  - generic [ref=f3e5]: Usuário
+  - textbox [active] [ref=f3e6]
+  - generic [ref=f3e7]: Senha
+  - textbox [ref=f3e8]
+  - button "Entrar" [ref=f3e9] [cursor=pointer]

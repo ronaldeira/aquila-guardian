@@ -1,0 +1,53 @@
+- generic [ref=e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=e3]:
+    - text: Nunca fez um currículo?
+    - emphasis [ref=e4]: Você já tem mais do que imagina.
+  - generic [ref=e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=e6]: "Cinco perguntas revelam a experiência que você não sabia que tinha — voluntariado, escola, bicos, responsabilidades — e montam a primeira versão do seu CV, pronta para imprimir ou salvar em PDF. Tudo acontece no seu navegador: nenhum dado sai daqui."
+  - generic [ref=e7]: "Regra da casa: só entra no CV o que é verdade. Experiência informal conta — e muito. Invenção não: ela desmorona na primeira entrevista, e nosso trabalho é você passar da entrevista."
+  - generic [ref=e8]:
+    - generic [ref=e9]: Pergunta 1 de 5
+    - heading "Quem é você?" [level=2] [ref=e10]
+    - generic [ref=e11]: Nome completo
+    - textbox "Nome completo" [ref=e12]:
+      - /placeholder: "ex.: Maria da Silva"
+    - generic [ref=e13]: Cidade / estado
+    - textbox "Cidade / estado" [ref=e14]:
+      - /placeholder: "ex.: Recife, PE"
+    - generic [ref=e15]: Contato — telefone e/ou e-mail
+    - textbox "Contato — telefone e/ou e-mail" [ref=e16]:
+      - /placeholder: "ex.: (81) 99999-9999 · maria@email.com"
+  - generic [ref=e17]:
+    - generic [ref=e18]: Pergunta 2 de 5
+    - heading "O que você está buscando?" [level=2] [ref=e19]
+    - generic [ref=e20]: Tipo de vaga ou área — seja direto; "primeira oportunidade" é honesto e funciona
+    - textbox "Tipo de vaga ou área — seja direto; \"primeira oportunidade\" é honesto e funciona" [ref=e21]:
+      - /placeholder: "ex.: Primeira oportunidade como auxiliar administrativo"
+  - generic [ref=e22]:
+    - generic [ref=e23]: Pergunta 3 de 5
+    - heading "Sua formação" [level=2] [ref=e24]
+    - generic [ref=e25]: Escola ou curso, e situação — uma linha por formação
+    - textbox "Escola ou curso, e situação — uma linha por formação" [ref=e26]:
+      - /placeholder: "ex.: Ensino Médio — Escola Estadual X (concluído em 2025)\nCurso de Informática Básica — SENAC (em andamento)"
+  - generic [ref=e27]:
+    - generic [ref=e28]: Pergunta 4 de 5
+    - heading "O que você já fez que conta como experiência?" [level=2] [ref=e29]
+    - paragraph [ref=e30]: Voluntariado, grêmio/igreja, bicos, vender doce, cuidar de irmão ou de idoso, projeto da escola, time de esporte, canal/loja online — tudo isso mostra responsabilidade, iniciativa e trabalho em equipe.
+    - generic [ref=e32]:
+      - button "remover" [ref=e33] [cursor=pointer]
+      - generic [ref=e34]: O que foi — atividade e onde
+      - 'textbox "ex.: Voluntariado na creche do bairro" [ref=e35]'
+      - generic [ref=e36]: Quando — período aproximado
+      - 'textbox "ex.: 2024 – hoje" [ref=e37]'
+      - generic [ref=e38]: O que você fazia e o que deu certo
+      - 'textbox "ex.: Ajudava na recreação de 20 crianças duas vezes por semana; organizei a festa junina com mais 3 voluntários." [ref=e39]'
+    - button "+ adicionar experiência" [ref=e40] [cursor=pointer]
+  - generic [ref=e41]:
+    - generic [ref=e42]: Pergunta 5 de 5
+    - heading "Habilidades e ferramentas" [level=2] [ref=e43]
+    - generic [ref=e44]: "O que você sabe fazer — uma por linha: idiomas, informática, e o que as pessoas dizem que você faz bem"
+    - 'textbox "O que você sabe fazer — uma por linha: idiomas, informática, e o que as pessoas dizem que você faz bem" [ref=e45]':
+      - /placeholder: "ex.: Excel básico\nInglês intermediário\nBoa comunicação com público (atendi clientes na loja da família)"
+  - button "Gerar meu currículo" [ref=e46] [cursor=pointer]
+  - contentinfo [ref=e47]: Este montador roda inteiro no seu navegador — nada é salvo em servidor algum. Modelo em formato limpo, sem foto e sem enfeite, do jeito que recrutador e sistema de triagem (ATS) preferem.

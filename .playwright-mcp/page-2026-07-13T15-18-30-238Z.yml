@@ -1,0 +1,203 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6]:
+    - link "Subscription" [ref=e11] [cursor=pointer]:
+      - /url: /subscription
+    - generic [ref=e13]:
+      - heading "Subscription" [level=1] [ref=e16]
+      - contentinfo [ref=e17]:
+        - generic [ref=e18]:
+          - link [ref=e19] [cursor=pointer]:
+            - /url: /
+            - img "Final Round AI Logo" [ref=e20]
+          - generic [ref=e21]:
+            - link [ref=e22] [cursor=pointer]:
+              - /url: https://www.facebook.com/finalroundai/
+              - img "Facebook" [ref=e23]
+            - link [ref=e24] [cursor=pointer]:
+              - /url: https://x.com/finalround_ai
+              - img "X" [ref=e25]
+            - link [ref=e26] [cursor=pointer]:
+              - /url: https://www.instagram.com/finalround_ai/
+              - img "Instagram" [ref=e27]
+            - link [ref=e28] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@finalroundai.com
+              - img "TikTok" [ref=e29]
+            - link [ref=e30] [cursor=pointer]:
+              - /url: https://www.youtube.com/@FinalRoundAI
+              - img "YouTube" [ref=e31]
+            - link [ref=e32] [cursor=pointer]:
+              - /url: https://www.producthunt.com/products/final-round-ai
+              - img "Product Hunt" [ref=e33]
+        - separator [ref=e34]
+        - navigation [ref=e35]:
+          - list [ref=e36]:
+            - listitem [ref=e37]: Company
+            - listitem [ref=e38]:
+              - link "About" [ref=e39] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e40]:
+              - link "Contact Us" [ref=e41] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e42]:
+              - link "Referral Program" [ref=e43] [cursor=pointer]:
+                - /url: /referral-program
+            - generic:
+              - listitem [ref=e44]:
+                - link "Special Discount" [ref=e45] [cursor=pointer]:
+                  - /url: /special-discount
+              - listitem [ref=e46]:
+                - link "Careers" [ref=e47] [cursor=pointer]:
+                  - /url: /careers
+              - listitem [ref=e48]:
+                - link "FAQ" [ref=e49] [cursor=pointer]:
+                  - /url: /frequently-asked-questions
+              - listitem [ref=e50]:
+                - link "Media Kit" [ref=e51] [cursor=pointer]:
+                  - /url: /media-kit
+              - listitem [ref=e52]:
+                - link "How Final Round AI Works" [ref=e53] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=nBoH3bjPLWQ
+              - listitem [ref=e54]:
+                - link "Changelog" [ref=e55] [cursor=pointer]:
+                  - /url: /updates
+            - listitem [ref=e56]:
+              - button "More" [ref=e57]
+          - list [ref=e61]:
+            - listitem [ref=e62]: Products
+            - listitem [ref=e63]:
+              - link "Interview Copilot" [ref=e64] [cursor=pointer]:
+                - /url: /interview-copilot
+            - listitem [ref=e65]:
+              - link "AI Mock Interview" [ref=e66] [cursor=pointer]:
+                - /url: /ai-mock-interview
+            - listitem [ref=e67]:
+              - link "Download Our App" [ref=e68] [cursor=pointer]:
+                - /url: /download
+            - generic:
+              - listitem [ref=e69]:
+                - link "General Interview" [ref=e70] [cursor=pointer]:
+                  - /url: /general-interview
+              - listitem [ref=e71]:
+                - link "Coding Interview" [ref=e72] [cursor=pointer]:
+                  - /url: /coding-interview
+              - listitem [ref=e73]:
+                - link "System Design Interview" [ref=e74] [cursor=pointer]:
+                  - /url: /system-design-interview
+              - listitem [ref=e75]:
+                - link "Hirevue Interviews" [ref=e76] [cursor=pointer]:
+                  - /url: /hirevue-interview-assistant
+              - listitem [ref=e77]:
+                - link "Phone Interviews" [ref=e78] [cursor=pointer]:
+                  - /url: /phone-interview
+              - listitem [ref=e79]:
+                - link "AI Salary Calculator" [ref=e80] [cursor=pointer]:
+                  - /url: /ai-salary-calculator
+            - listitem [ref=e81]:
+              - button "More" [ref=e82]
+          - list [ref=e86]:
+            - listitem [ref=e87]: Use Cases
+            - listitem [ref=e88]:
+              - link "For Software Engineers" [ref=e89] [cursor=pointer]:
+                - /url: /use-cases/software-engineers
+            - listitem [ref=e90]:
+              - link "For Product Managers" [ref=e91] [cursor=pointer]:
+                - /url: /use-cases/product-managers
+            - listitem [ref=e92]:
+              - link "For Consultants" [ref=e93] [cursor=pointer]:
+                - /url: /use-cases/for-consultants
+            - generic:
+              - listitem [ref=e94]:
+                - link "For Data Scientists" [ref=e95] [cursor=pointer]:
+                  - /url: /use-cases/data-scientists
+              - listitem [ref=e96]:
+                - link "For Finance Professionals" [ref=e97] [cursor=pointer]:
+                  - /url: /use-cases/finance-professionals
+              - listitem [ref=e98]:
+                - link "For Remote Jobs" [ref=e99] [cursor=pointer]:
+                  - /url: /use-cases/remote-jobs
+            - listitem [ref=e100]:
+              - button "More" [ref=e101]
+          - list [ref=e105]:
+            - listitem [ref=e106]: AI Tools
+            - listitem [ref=e107]:
+              - link "Coding Interview Copilot" [ref=e108] [cursor=pointer]:
+                - /url: /coding-copilot
+            - listitem [ref=e109]:
+              - link "AI Career Coach" [ref=e110] [cursor=pointer]:
+                - /url: /career-coach
+            - listitem [ref=e111]:
+              - link "Resume Checker" [ref=e112] [cursor=pointer]:
+                - /url: /resume-checker
+            - generic:
+              - listitem [ref=e113]:
+                - link "Recruiters Hotline" [ref=e114] [cursor=pointer]:
+                  - /url: /recruiters-hotline
+              - listitem [ref=e115]:
+                - link "Cover Letter Generator" [ref=e116] [cursor=pointer]:
+                  - /url: /cover-letter-generator
+              - listitem [ref=e117]:
+                - link "LinkedIn Profile Optimizer" [ref=e118] [cursor=pointer]:
+                  - /url: /linkedin-profile-optimizer
+              - listitem [ref=e119]:
+                - link "LinkedIn Resume Builder" [ref=e120] [cursor=pointer]:
+                  - /url: /linkedin-resume-builder
+              - listitem [ref=e121]:
+                - link "LeetCode Interview Assistant" [ref=e122] [cursor=pointer]:
+                  - /url: /leetcode-interview-assistant
+              - listitem [ref=e123]:
+                - link "Salary to Hourly Calculator" [ref=e124] [cursor=pointer]:
+                  - /url: /salary-to-hourly-calculator
+              - listitem [ref=e125]:
+                - link "College Admission Interviews" [ref=e126] [cursor=pointer]:
+                  - /url: /college-admission
+              - listitem [ref=e127]:
+                - link "Speech Analysis" [ref=e128] [cursor=pointer]:
+                  - /url: /speech-analysis
+            - listitem [ref=e129]:
+              - button "More" [ref=e130]
+          - list [ref=e134]:
+            - listitem [ref=e135]: Resources
+            - listitem [ref=e136]:
+              - link "Blogs" [ref=e137] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e138]:
+              - link "Community" [ref=e139] [cursor=pointer]:
+                - /url: https://www.finalroundai.com/community
+            - listitem [ref=e140]:
+              - link "Tech Layoffs" [ref=e141] [cursor=pointer]:
+                - /url: /tech-layoffs
+            - generic:
+              - listitem [ref=e142]:
+                - link "Glossary" [ref=e143] [cursor=pointer]:
+                  - /url: /glossary
+              - listitem [ref=e144]:
+                - link "Interview Question Bank" [ref=e145] [cursor=pointer]:
+                  - /url: /interview-questions
+              - listitem [ref=e146]:
+                - link "FAQ" [ref=e147] [cursor=pointer]:
+                  - /url: /frequently-asked-questions
+              - listitem [ref=e148]:
+                - link "Testimonials" [ref=e149] [cursor=pointer]:
+                  - /url: /#testimonials
+              - listitem [ref=e150]:
+                - link "Comparison" [ref=e151] [cursor=pointer]:
+                  - /url: /compare
+            - listitem [ref=e152]:
+              - button "More" [ref=e153]
+        - separator [ref=e157]
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - iframe [ref=e161]:
+              - link "All services are online" [ref=f1e2] [cursor=pointer]:
+                - /url: https://status.finalroundai.com
+            - generic [ref=e162]:
+              - link "Refund Policy" [ref=e164] [cursor=pointer]:
+                - /url: /refund-policy
+              - link "Privacy Policy" [ref=e166] [cursor=pointer]:
+                - /url: /privacy-policy
+              - link "Terms & Conditions" [ref=e168] [cursor=pointer]:
+                - /url: /terms-of-use
+              - link "Security" [ref=e170] [cursor=pointer]:
+                - /url: /security
+          - generic [ref=e171]: "Disclaimer: This platform provides guidance, resources, and support to enhance your job search. However, securing employment within 30 days depends on various factors beyond our control, including market conditions, individual effort, and employer decisions. We do not guarantee job placement within any specific timeframe. © 2026 Final Round AI, 188 King St, Unit 402 San Francisco, CA, 94107"
+  - region "Notifications alt+T"

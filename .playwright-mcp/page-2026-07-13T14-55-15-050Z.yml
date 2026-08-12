@@ -1,0 +1,18 @@
+- generic [active] [ref=f3e1]:
+  - main [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - heading "app.jobscan.co" [level=1] [ref=f3e5]
+      - heading "Performing security verification" [level=2] [ref=f3e6]
+      - paragraph [ref=f3e7]: This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+  - contentinfo [ref=f3e8]:
+    - generic [ref=f3e10]:
+      - generic [ref=f3e12]:
+        - text: "Ray ID:"
+        - code [ref=f3e13]: a1a91f277b0cdbce
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]:
+          - text: Performance and Security by
+          - link "Cloudflare" [ref=f3e16] [cursor=pointer]:
+            - /url: https://www.cloudflare.com?utm_source=challenge&utm_campaign=m
+        - link "Privacy" [ref=f3e18] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/privacypolicy/

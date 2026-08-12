@@ -1,0 +1,91 @@
+- generic [ref=f10e2]:
+  - text: TrueConnections Career
+  - heading [level=1] [ref=f10e3]:
+    - text: Nunca fez um currículo?
+    - emphasis [ref=f10e4]: Um coach te guia — e você já tem mais do que imagina.
+  - generic [ref=f10e5]: grátis · sem cadastro · nada é salvo
+  - paragraph [ref=f10e6]: "Não é um formulário: a cada pergunta a gente te ajuda a puxar o que faz um CV ser forte — número, resultado, a competência escondida numa experiência informal. No fim, montamos a primeira versão com resumo, verbos de ação e formato que passa nos filtros — pronta pra imprimir ou salvar em PDF. Tudo no seu navegador."
+  - generic [ref=f10e7]: "Regra da casa: só entra no CV o que é verdade. Experiência informal conta — e muito. A gente ajuda a NOMEAR o que você já fez; nunca a inventar. Verdade inflada desmorona na entrevista, e nosso trabalho é você passar da entrevista."
+  - generic [ref=f10e8]:
+    - generic [ref=f10e9]: Passo 1 de 5
+    - heading "Quem é você?" [level=2] [ref=f10e10]
+    - generic [ref=f10e11]: Nome completo
+    - textbox "Nome completo" [ref=f10e12]:
+      - /placeholder: "ex.: Maria da Silva"
+    - generic [ref=f10e13]:
+      - generic [ref=f10e14]:
+        - generic [ref=f10e15]: Cidade / estado
+        - textbox "Cidade / estado" [ref=f10e16]:
+          - /placeholder: "ex.: Recife, PE"
+      - generic [ref=f10e17]:
+        - generic [ref=f10e18]: Contato — telefone e/ou e-mail
+        - textbox "Contato — telefone e/ou e-mail" [ref=f10e19]:
+          - /placeholder: (81) 99999-9999 · maria@email.com
+    - generic [ref=f10e20]: LinkedIn — opcional, cole o link do seu perfil
+    - textbox "LinkedIn — opcional, cole o link do seu perfil" [ref=f10e21]:
+      - /placeholder: linkedin.com/in/maria
+  - generic [ref=f10e22]:
+    - generic [ref=f10e23]: Passo 2 de 5
+    - heading "Que vaga ou área você quer?" [level=2] [ref=f10e24]
+    - paragraph [ref=f10e25]: Ser direto ajuda o recrutador — e "primeira oportunidade" é honesto e funciona.
+    - generic [ref=f10e26]: Objetivo
+    - textbox "Objetivo" [ref=f10e27]:
+      - /placeholder: "ex.: Primeira oportunidade como auxiliar administrativo"
+    - generic [ref=f10e28]: Em uma frase, por que essa área? — opcional; vira a 1ª linha do seu resumo
+    - textbox "Em uma frase, por que essa área? — opcional; vira a 1ª linha do seu resumo" [ref=f10e29]:
+      - /placeholder: "ex.: Gosto de organização e de resolver o problema das pessoas"
+  - generic [ref=f10e30]:
+    - generic [ref=f10e31]: Passo 3 de 5
+    - heading "O que você já fez que conta como experiência?" [level=2] [ref=f10e32]
+    - paragraph [ref=f10e33]: "Voluntariado, grêmio/igreja, bicos, vender doce, cuidar de irmão ou de idoso, projeto de escola, time, loja da família — tudo mostra responsabilidade e iniciativa. O segredo do CV bom: número e resultado."
+    - generic [ref=f10e35]:
+      - button "remover" [ref=f10e36] [cursor=pointer]
+      - generic [ref=f10e37]: O que foi — atividade e onde
+      - 'textbox "ex.: Voluntariado na creche do bairro" [ref=f10e38]'
+      - generic [ref=f10e39]: Quando — período aproximado
+      - 'textbox "ex.: 2024 – hoje" [ref=f10e40]'
+      - generic [ref=f10e41]: "Comece com um verbo de ação:"
+      - generic [ref=f10e42]:
+        - button "Organizei" [ref=f10e43] [cursor=pointer]
+        - button "Atendi" [ref=f10e44] [cursor=pointer]
+        - button "Coordenei" [ref=f10e45] [cursor=pointer]
+        - button "Ajudei" [ref=f10e46] [cursor=pointer]
+        - button "Vendi" [ref=f10e47] [cursor=pointer]
+        - button "Cuidei" [ref=f10e48] [cursor=pointer]
+        - button "Ensinei" [ref=f10e49] [cursor=pointer]
+      - generic [ref=f10e50]: O que você fazia
+      - 'textbox "ex.: Ajudava na recreação das crianças e organizava as atividades da semana." [ref=f10e51]'
+      - generic [ref=f10e52]:
+        - generic [ref=f10e53]:
+          - generic [ref=f10e54]: Quantas pessoas/itens/clientes? — por dia ou semana
+          - 'textbox "ex.: ~20 crianças" [ref=f10e55]'
+        - generic [ref=f10e56]:
+          - generic [ref=f10e57]: O que melhorou por causa de você? — opcional
+          - 'textbox "ex.: festa junina organizada com 3 voluntários" [ref=f10e58]'
+    - button "+ adicionar experiência" [ref=f10e59] [cursor=pointer]
+  - generic [ref=f10e60]:
+    - generic [ref=f10e61]: Passo 4 de 5
+    - heading "Suas forças — com um exemplo de cada" [level=2] [ref=f10e62]
+    - paragraph [ref=f10e63]: Três palavras que um chefe, professor ou líder usaria pra te descrever. O exemplo é o que transforma "sou comunicativa" em prova.
+    - generic [ref=f10e64]:
+      - generic [ref=f10e65]:
+        - 'textbox "força (ex.: Responsável)" [ref=f10e66]'
+        - 'textbox "exemplo (ex.: cuidei do meu irmão por 4 anos)" [ref=f10e67]'
+      - generic [ref=f10e68]:
+        - 'textbox "força (ex.: Responsável)" [ref=f10e69]'
+        - 'textbox "exemplo (ex.: cuidei do meu irmão por 4 anos)" [ref=f10e70]'
+    - button "+ adicionar força" [ref=f10e71] [cursor=pointer]
+  - generic [ref=f10e72]:
+    - generic [ref=f10e73]: Passo 5 de 5
+    - heading "Formação, habilidades e idiomas" [level=2] [ref=f10e74]
+    - generic [ref=f10e75]: Formação — uma linha por curso, com a situação
+    - textbox "Formação — uma linha por curso, com a situação" [ref=f10e76]:
+      - /placeholder: "Ensino Médio — Escola Estadual X (concluído em 2025)\nInformática Básica — SENAC (em andamento)"
+    - generic [ref=f10e77]: Habilidades e ferramentas — uma por linha (Excel, redes sociais, direção...)
+    - textbox "Habilidades e ferramentas — uma por linha (Excel, redes sociais, direção...)" [ref=f10e78]:
+      - /placeholder: "Excel básico\nBoa organização\nAtendimento ao público"
+    - generic [ref=f10e79]: Idiomas — opcional, com o nível
+    - textbox "Idiomas — opcional, com o nível" [ref=f10e80]:
+      - /placeholder: "ex.: Inglês intermediário; Espanhol básico"
+  - button "Montar meu currículo" [ref=f10e81] [cursor=pointer]
+  - contentinfo [ref=f10e82]: Este montador roda inteiro no seu navegador — nada é salvo em servidor algum. Modelo em formato limpo, sem foto e sem enfeite, do jeito que recrutador e sistema de triagem (ATS) preferem.
